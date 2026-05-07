@@ -1,0 +1,42 @@
+---
+const services = [
+  {
+    title: "Tonte & Entretien",
+    desc: "Un gazon impeccable et des bordures nettes pour un jardin toujours soigné.",
+    icon: "🌱"
+  },
+  {
+    title: "Élagage & Abattage",
+    desc: "Taille sécurisée de vos arbres et arbustes pour leur santé et votre sécurité.",
+    icon: "🌳"
+  },
+  {
+    title: "Aménagement",
+    desc: "Création de parterres, terrasses et espaces verts selon vos envies.",
+    icon: "🏡"
+  },
+  {
+    title: "Nettoyage & Déblayage",
+    desc: "Remise en état de terrains en friche et évacuation des déchets verts.",
+    icon: "🧹"
+  }
+];
+---
+<section id="services" class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-3xl md:text-5xl font-bold text-slate-900 mb-6">Nos Services</h2>
+      <p class="text-lg text-slate-600">Des solutions sur mesure pour l'entretien et la valorisation de votre patrimoine extérieur.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      {services.map(service => (
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-green-200 transition-all hover:shadow-xl group">
+          <div class="text-4xl mb-6 group-hover:scale-110 transition-transform inline-block">{service.icon}</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-4">{service.title}</h3>
+          <p class="text-slate-600 leading-relaxed">{service.desc}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
